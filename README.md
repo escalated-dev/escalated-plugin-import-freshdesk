@@ -65,4 +65,4 @@ This plugin imports tickets, contacts, agents, groups, tags, custom fields and f
 
 ## License
 
-MIT. Copyright (c) 2026 Escalated.dev. See [LICENSE](LICENSE).
+AGPL-3.0. Copyright (c) 2026 Escalated.dev. See [LICENSE](LICENSE).
